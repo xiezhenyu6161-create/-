@@ -1,0 +1,25 @@
+<svg width="1200" height="1400" viewBox="0 0 1200 1400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="200" y1="0" x2="1000" y2="1400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F1722"/>
+      <stop offset="1" stop-color="#05070B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 430) rotate(90) scale(520 450)">
+      <stop stop-color="#7DD3FC" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#7DD3FC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="1400" rx="48" fill="url(#bg)"/>
+  <rect width="1200" height="1400" rx="48" fill="url(#glow)"/>
+  <circle cx="600" cy="460" r="240" fill="#101827" stroke="rgba(125,211,252,0.22)" stroke-width="2"/>
+  <path d="M600 460c80 0 146-66 146-148S680 164 600 164s-146 66-146 148 66 148 146 148Z" fill="#D8E8F8" fill-opacity="0.14"/>
+  <path d="M460 740c0-77 62-140 140-140h0c77 0 140 63 140 140v150H460V740Z" fill="#D8E8F8" fill-opacity="0.12"/>
+  <path d="M500 466c0-18 15-33 33-33h134c18 0 33 15 33 33v18H500v-18Z" fill="#05070B" fill-opacity="0.7"/>
+  <path d="M520 814c40 18 88 28 140 28s100-10 140-28v184H520V814Z" fill="#0B1320"/>
+  <path d="M372 1110c44-172 170-258 228-258s184 86 228 258" stroke="#7DD3FC" stroke-opacity="0.32" stroke-width="10" stroke-linecap="round"/>
+  <path d="M250 260h700" stroke="#7DD3FC" stroke-opacity="0.1" stroke-width="4"/>
+  <path d="M250 1140h700" stroke="#7DD3FC" stroke-opacity="0.1" stroke-width="4"/>
+  <circle cx="900" cy="310" r="5" fill="#8BFFA9" fill-opacity="0.9"/>
+  <circle cx="304" cy="1000" r="5" fill="#7DD3FC" fill-opacity="0.9"/>
+  <text x="600" y="1310" fill="#C7D4E6" fill-opacity="0.42" font-family="Space Grotesk, Arial, sans-serif" font-size="56" text-anchor="middle">谢振宇</text>
+</svg>

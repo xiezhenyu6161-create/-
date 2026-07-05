@@ -1,0 +1,24 @@
+.lightfall-container {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.lightfall-container canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.lightfall-container[data-fallback="true"] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lightfall-container {
+    opacity: 0.58;
+  }
+}

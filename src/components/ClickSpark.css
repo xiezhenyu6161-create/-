@@ -1,0 +1,19 @@
+.click-spark-root {
+  position: relative;
+  min-height: 100vh;
+}
+
+.click-spark-canvas {
+  position: fixed;
+  z-index: 60;
+  inset: 0;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .click-spark-canvas {
+    display: none;
+  }
+}

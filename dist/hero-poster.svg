@@ -1,0 +1,29 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroBg" x1="220" y1="80" x2="1680" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B111B"/>
+      <stop offset="1" stop-color="#05070B"/>
+    </linearGradient>
+    <radialGradient id="heroGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1240 350) rotate(104) scale(650 700)">
+      <stop stop-color="#7DD3FC" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#7DD3FC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#heroBg)"/>
+  <rect width="1920" height="1080" fill="url(#heroGlow)"/>
+  <path d="M-20 860C440 650 750 520 1180 560C1480 587 1700 700 1940 500" stroke="#7DD3FC" stroke-opacity="0.18" stroke-width="28" stroke-linecap="round"/>
+  <path d="M-20 918C460 708 780 578 1220 618C1510 644 1730 758 1940 558" stroke="#8BFFA9" stroke-opacity="0.08" stroke-width="16" stroke-linecap="round"/>
+  <rect x="140" y="150" width="540" height="54" rx="27" fill="#0E1726" stroke="rgba(125,211,252,0.16)"/>
+  <rect x="140" y="232" width="680" height="18" rx="9" fill="#D7E5F5" fill-opacity="0.3"/>
+  <rect x="140" y="268" width="520" height="18" rx="9" fill="#D7E5F5" fill-opacity="0.16"/>
+  <rect x="140" y="378" width="360" height="320" rx="28" fill="#0F1723" stroke="rgba(125,211,252,0.12)"/>
+  <rect x="560" y="378" width="1200" height="320" rx="28" fill="#0C1320" stroke="rgba(125,211,252,0.1)"/>
+  <rect x="626" y="442" width="270" height="20" rx="10" fill="#7DD3FC" fill-opacity="0.66"/>
+  <rect x="626" y="482" width="420" height="16" rx="8" fill="#D7E5F5" fill-opacity="0.22"/>
+  <rect x="626" y="514" width="360" height="16" rx="8" fill="#D7E5F5" fill-opacity="0.14"/>
+  <rect x="626" y="590" width="166" height="46" rx="23" fill="#7DD3FC" fill-opacity="0.14" stroke="rgba(125,211,252,0.3)"/>
+  <rect x="814" y="590" width="166" height="46" rx="23" fill="#8BFFA9" fill-opacity="0.1" stroke="rgba(139,255,169,0.18)"/>
+  <circle cx="1520" cy="188" r="6" fill="#8BFFA9"/>
+  <circle cx="218" cy="846" r="6" fill="#7DD3FC"/>
+  <text x="140" y="964" fill="#D7E5F5" fill-opacity="0.22" font-family="Space Grotesk, Arial, sans-serif" font-size="58">谢振宇｜AI 内容运营作品集</text>
+</svg>
