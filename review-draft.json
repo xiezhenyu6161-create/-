@@ -1,0 +1,616 @@
+{
+  "version": 1,
+  "content": {
+    "portfolioData": {
+      "name": "谢振宇",
+      "initials": "ZY",
+      "portrait": {
+        "id": "portrait-professional",
+        "src": "/assets/images/portrait-professional.png",
+        "thumb": "/assets/images/portrait-professional.png",
+        "alt": "谢振宇的个人职业头像",
+        "caption": "个人职业头像",
+        "scale": 1
+      },
+      "role": "AI内容运营编导",
+      "personalLine": "26岁｜本科｜党员｜上海浦东新区",
+      "location": "上海浦东新区",
+      "phone": "13062619706",
+      "phoneDisplay": "130 6261 9706",
+      "email": "2151785434@qq.com",
+      "heroEyebrow": "AI CONTENT OPERATOR · SHANGHAI",
+      "heroTitle": [
+        "AI运营，",
+        "把内容经验变成",
+        "可复制的生产力"
+      ],
+      "expectedSalary": "13—15K",
+      "heroDescription": "把选题判断、脚本、拍摄、剪辑、分发与复盘串成一套能持续交付结果的工作流。",
+      "profileParagraphs": [
+        "2年知识IP内容编导与AI辅助内容生产经验，熟悉知识IP从选题判断、脚本撰写、拍摄执行、剪辑把控、多平台分发到数据复盘的完整内容闭环。",
+        "两段工作经历，一段是做“分众江南春”的账号，主要负责拍摄、剪辑任务。另一段是知识付费赛道“帆书李蕾讲经典”，负责选题、脚本、拍摄、剪辑、发布与复盘全流程，主导112条原创内容，粉丝量从17.2万涨到33.4万，期间涨粉16.2万。并通过扣子工作流拆解竞品，将前期资料整理效率提升3倍。用Codex搭建IP大脑，将与IP的对接成本降低60%左右；搭建数字人工作流，为IP节省补拍成本。",
+        "25年上半年在上海电机学院担任过半个学期的外聘老师，主要教授虚拟引擎Unity的基础知识。",
+        "24年7月至今，在学校做过4次AI行业分享。"
+      ],
+      "stats": [
+        {
+          "value": "248",
+          "unit": "条",
+          "label": "主导或参与内容"
+        },
+        {
+          "value": "16.2",
+          "unit": "万",
+          "label": "账号粉丝净增长"
+        },
+        {
+          "value": "3",
+          "unit": "倍",
+          "label": "资料整理效率"
+        },
+        {
+          "value": "50%—67%",
+          "unit": "",
+          "label": "脚本对稿成本降低"
+        }
+      ],
+      "experiences": [
+        {
+          "period": "2024.07—2026.05",
+          "company": "上海黄豆网络科技有限公司",
+          "role": "AI内容运营编导",
+          "detail": "负责知识IP从选题、脚本到拍摄、剪辑、发布与复盘的完整内容闭环。"
+        },
+        {
+          "period": "2024.03—2024.05",
+          "company": "分众传媒",
+          "role": "商业IP视频剪辑实习生",
+          "detail": "参与分众江南春商业IP内容剪辑、选题讨论与案例素材整理。"
+        },
+        {
+          "period": "2024—至今",
+          "company": "教学与行业分享",
+          "role": "外聘教师 / AI分享者",
+          "detail": "教授Unity基础课程，并在高校完成4次AI行业主题分享。"
+        }
+      ],
+      "strengths": [
+        {
+          "index": "01",
+          "title": "内容判断与脚本",
+          "text": "从争议度、情绪浓度、IP适配度和平台传播性判断选题，让内容既有观点，也有传播入口。",
+          "tags": [
+            "选题策划",
+            "脚本结构",
+            "IP口吻"
+          ]
+        },
+        {
+          "index": "02",
+          "title": "AI工作流搭建",
+          "text": "把竞品研究、逐字稿处理、观点提取和内容校准连接起来，减少重复劳动和沟通轮次。",
+          "tags": [
+            "Codex",
+            "扣子工作流",
+            "知识库"
+          ]
+        },
+        {
+          "index": "03",
+          "title": "拍摄剪辑全流程",
+          "text": "能从现场执行一路跟到最终发布，用镜头、节奏、字幕和包装保障内容完整落地。",
+          "tags": [
+            "拍摄执行",
+            "PR / AE",
+            "多平台分发"
+          ]
+        },
+        {
+          "index": "04",
+          "title": "工具原型落地",
+          "text": "针对运营现场的真实麻烦做小工具，让内容筛选、拍摄准备和素材管理更快一步。",
+          "tags": [
+            "运营工具",
+            "快速原型",
+            "问题拆解"
+          ]
+        }
+      ]
+    },
+    "resumeData": {
+      "mainExperience": {
+        "company": "上海黄豆网络科技有限公司",
+        "role": "AI内容运营编导",
+        "period": "2024.07—2026.05",
+        "facts": [
+          {
+            "label": "项目账号",
+            "text": "帆书李蕾讲经典，定位为人文社科、经典阅读、个人成长类知识IP账号"
+          },
+          {
+            "label": "内容方向",
+            "text": "围绕经典文本、人文社科议题、亲密关系、女性成长与人生认知，策划具备情绪共鸣、观点反转和知识增量的短视频内容。"
+          },
+          {
+            "label": "发布平台",
+            "text": "抖音、小红书、视频号；根据平台用户语境调整标题、封面、开头节奏和发布策略，并跟踪点赞、评论、收藏、分享及私域线索表现。"
+          }
+        ],
+        "overview": "负责知识IP账号的短视频内容编导与AI辅助内容生产，围绕IP表达习惯和账号定位，完成选题判断、资料检索、脚本撰写、拍摄、剪辑、多平台分发和数据复盘，推动内容从创意到上线形成完整闭环。"
+      },
+      "secondaryExperience": {
+        "company": "分众传媒",
+        "role": "商业IP视频剪辑实习生",
+        "period": "2024.03—2024.05",
+        "project": "项目账号：分众江南春，内容方向为商业认知、品牌营销、创业经营与企业管理。",
+        "points": [
+          "负责商业IP口播短视频剪辑，根据内容重点调整节奏、删减无效停顿、优化信息密度，并完成字幕、包装和基础视觉呈现，保障商业认知类内容表达清晰。",
+          "参与品牌营销、创业经营和商业认知方向的选题讨论，协助整理商业案例与口播内容素材。"
+        ]
+      },
+      "education": {
+        "school": "上海电机学院｜数字媒体艺术",
+        "period": "2020.09—2024.06"
+      },
+      "awards": [
+        "2021—2022年，上海电机学院博学奖学金二等奖",
+        "2022—2023年，上海电机学院博学奖学金二等奖",
+        "2023年，全国大学生广告艺术大赛二等奖"
+      ],
+      "skills": [
+        {
+          "label": "内容能力",
+          "text": "选题判断、脚本结构设计、IP口吻校准、拍摄执行、多平台分发、数据复盘、长视频二次编导"
+        },
+        {
+          "label": "视频与视觉",
+          "text": "PR、剪映、PS、AE"
+        },
+        {
+          "label": "AI工具",
+          "text": "Codex、Claude Code、ChatGPT，扣子工作流、DeepSeek、Fish Audio、TTS2、飞影、ComfyUI、Stable Diffusion、可灵、即梦Seedance 2.0、RunningHub无线画布（AI短剧工作流）、百度一镜。"
+        }
+      ],
+      "selfBuiltTools": [
+        "抖音排序插件",
+        "IP助理拍摄助手APP",
+        "小六壬APP（玄学小玩具，平时可以用来测测选题能不能爆）"
+      ]
+    },
+    "evidenceBlocks": [
+      {
+        "id": "content-growth",
+        "number": "01",
+        "title": "内容生产与账号增长",
+        "text": "主导完成112条原创短视频的选题、脚本、拍摄、剪辑、发布与复盘，并参与完成及复核136条讲书、访谈、演讲及直播切片；运营期间抖音账号粉丝由17.2万增长至33.4万，增长16.2万、增幅约94%，月均私域加群线索由50+提升至100+。",
+        "images": [
+          {
+            "id": "01-studio-recording",
+            "src": "/assets/images/01-studio-recording.webp",
+            "thumb": "/assets/thumbs/01-studio-recording.webp",
+            "alt": "李蕾老师在室内录制内容，相机取景器同步显示拍摄画面",
+            "caption": "知识IP内容录制现场",
+            "scale": 1
+          },
+          {
+            "id": "02-shooting-behind-scenes",
+            "src": "/assets/images/02-shooting-behind-scenes.webp",
+            "thumb": "/assets/thumbs/02-shooting-behind-scenes.webp",
+            "alt": "谢振宇在拍摄现场操作相机",
+            "caption": "拍摄执行与现场把控",
+            "scale": 1
+          }
+        ]
+      },
+      {
+        "id": "viral-content",
+        "number": "02",
+        "title": "爆款内容编导",
+        "text": "基于李蕾老师历史内容搭建AI辅助的IP表达素材库，提炼其个人经历、语言风格和价值判断；围绕“兴趣如何变成长期事业”的话题，采用“真实困境—错误排除—名人启发—个人验证—结果证明—活动转化”的脚本结构，完成《我是怎么找到适合我自己的赚钱方法的？》的选题、脚本、拍摄、剪辑、发布与复盘，最终获得点赞18741、评论825、收藏9824、分享3700。验证了“真实个人经历＋赚钱话题＋可复制认知”在女性成长内容中的有效性。",
+        "images": [
+          {
+            "id": "03-viral-money-method",
+            "src": "/assets/images/03-viral-money-method.webp",
+            "thumb": "/assets/thumbs/03-viral-money-method.webp",
+            "alt": "“我到底要靠什么挣钱”爆款短视频画面与互动数据",
+            "caption": "代表作获得18741赞、9824收藏、3700分享",
+            "scale": 1
+          }
+        ]
+      },
+      {
+        "id": "competitor-research",
+        "number": "03",
+        "title": "AI竞品研究工作流",
+        "text": "搭建同赛道高数据内容样本库，通过用Codex自制的插件配合扣子工作流完成逐字稿提取、结构拆解和关键词聚类，再人工判断可迁移的选题逻辑、情绪入口、开头冲突和脚本结构；单次资料整理时间由1—2天缩短至约半天，处理效率提升至约3倍，并沉淀为选题库和脚本结构参考。",
+        "images": [
+          {
+            "id": "feishu-competitor-01",
+            "src": "/assets/feishu/competitor/01.png",
+            "thumb": "/assets/feishu/competitor/01.png",
+            "alt": "抖音博主主页上打开热点宝达人提取插件",
+            "caption": "在抖音主页直接调用热点宝达人提取插件",
+            "scale": 1
+          },
+          {
+            "id": "feishu-competitor-02",
+            "src": "/assets/feishu/competitor/02.png",
+            "thumb": "/assets/feishu/competitor/02.png",
+            "alt": "插件提取出的博主基础信息、数据趋势和粉丝画像数据",
+            "caption": "自动整理博主基础信息与粉丝画像数据",
+            "scale": 1
+          },
+          {
+            "id": "feishu-competitor-03",
+            "src": "/assets/feishu/competitor/03.png",
+            "thumb": "/assets/feishu/competitor/03.png",
+            "alt": "热点宝达人提取插件的同步和筛选按钮",
+            "caption": "主页作品同步与筛选同步入口",
+            "scale": 1
+          },
+          {
+            "id": "feishu-competitor-04",
+            "src": "/assets/feishu/competitor/04.png",
+            "thumb": "/assets/feishu/competitor/04.png",
+            "alt": "按发布日期和点赞量筛选抖音主页作品",
+            "caption": "按日期、点赞量筛选需要同步的作品",
+            "scale": 1
+          },
+          {
+            "id": "feishu-competitor-05",
+            "src": "/assets/feishu/competitor/05.png",
+            "thumb": "/assets/feishu/competitor/05.png",
+            "alt": "同步到飞书多维表格的竞品作品数据",
+            "caption": "主页作品数据同步至飞书多维表格",
+            "scale": 1
+          },
+          {
+            "id": "feishu-competitor-06",
+            "src": "/assets/feishu/competitor/06.png",
+            "thumb": "/assets/feishu/competitor/06.png",
+            "alt": "输入抖音视频链接后自动提取逐字稿的扣子工作流",
+            "caption": "扣子工作流自动提取视频逐字稿",
+            "scale": 1
+          },
+          {
+            "id": "feishu-competitor-07",
+            "src": "/assets/feishu/competitor/07.png",
+            "thumb": "/assets/feishu/competitor/07.png",
+            "alt": "包含竞品数据和逐字稿的飞书多维表格",
+            "caption": "竞品数据与逐字稿汇总到同一张表",
+            "scale": 1
+          }
+        ],
+        "galleryGroups": [
+          {
+            "indexes": [
+              0,
+              1
+            ],
+            "layout": "wide-narrow",
+            "note": "在Chrome浏览器安装好这个插件，打开一个博主的主页后，点击插件中的“去热点宝提取”。它会自动跳转到这个博主的热点宝页面，并且自动扒取热点宝的信息，下载到本地。内容包含基础信息、数据趋势、粉丝画像等。"
+          },
+          {
+            "indexes": [
+              2,
+              3
+            ],
+            "layout": "narrow-wide"
+          },
+          {
+            "indexes": [
+              4
+            ],
+            "layout": "single",
+            "note": "点击“同步主页作品”，可以把博主主页的全部作品信息同步到飞书多维表格。\n点击“筛选作品同步”，可以选择日期范围，将对应作品同步到飞书多维表格。"
+          },
+          {
+            "indexes": [
+              5,
+              6
+            ],
+            "layout": "single",
+            "note": "扣子工作流通过输入抖音视频链接，可以自动提取视频逐字稿。\n把插件和工作流串联起来，先用插件提取抖音主页信息，再用视频链接提取逐字稿，最后整合进飞书文档，大量节省竞品资料整理时间。"
+          }
+        ]
+      },
+      {
+        "id": "voice-calibration",
+        "number": "04",
+        "title": "AI辅助IP口吻校准",
+        "text": "基于IP历史视频、讲书内容和过往脚本，整理观点库、常用表达、语气风格和价值判断标准，形成AI辅助的IP表达校准流程，用于脚本初稿的口吻审核与改写；常规脚本与IP的对稿轮次由2—3次减少至1次，沟通成本降低约50%—67%，提升脚本一次通过率。制作了IP定位Skill、开头Skill、文案Skill、标题Skill以及选题Skill，同时总结出了一份IP大脑知识库。",
+        "images": [
+          {
+            "id": "feishu-voice-02",
+            "src": "/assets/feishu/voice/02.png",
+            "thumb": "/assets/feishu/voice/02.png",
+            "alt": "包含定位、开头、文案、选题和标题模块的IP助理方法库",
+            "caption": "IP助理方法库与IP大脑知识库",
+            "scale": 1
+          },
+          {
+            "id": "feishu-voice-01",
+            "src": "/assets/feishu/voice/01.png",
+            "thumb": "/assets/feishu/voice/01.png",
+            "alt": "多IP版本的定位、开头和文案Skill升级说明",
+            "caption": "面向多类IP的定位、开头和文案Skill",
+            "scale": 1
+          }
+        ],
+        "galleryGroups": [
+          {
+            "indexes": [
+              0,
+              1
+            ],
+            "layout": "voice-swap"
+          }
+        ]
+      },
+      {
+        "id": "long-video",
+        "number": "05",
+        "title": "长视频二次编导",
+        "text": "将讲书、访谈、演讲及直播内容转为逐字稿，使用cloude-Opus-4.7初筛观点密度、故事完整度、冲突点和金句片段，再进行人工复核与二次编导判断；整个短视频切片的制作时长由1—1.5天缩短至1天以内，提升短视频切片制作效率和内容判断稳定性。针对“恋爱脑”争议话题对原有的长视频进行切片，采用“争议问题—经典佐证—重新定义—价值升华”的脚本结构，《“恋爱脑”就该挨骂吗？》，最终获得点赞22317、评论1021、收藏7350、分享7495，收藏与分享数据突出，验证了该结构在情绪议题与知识表达结合上的有效性。",
+        "images": [
+          {
+            "id": "10-love-brain-case",
+            "src": "/assets/images/10-love-brain-case.webp",
+            "thumb": "/assets/thumbs/10-love-brain-case.webp",
+            "alt": "“恋爱脑就该挨骂吗”短视频画面",
+            "caption": "长视频二次编导代表作：22317赞、7350收藏、7495分享",
+            "scale": 1
+          }
+        ]
+      },
+      {
+        "id": "digital-human",
+        "number": "06",
+        "title": "AI数字人内容交付",
+        "text": "针对临时补拍、镜头缺失和交付周期紧张等情况，使用comfyui工作流，搭建“IP本人录音＋AI画面生成＋后期剪辑”的补拍流程，减少重复拍摄对服装、妆发和场景的依赖，单次节省约1—2小时准备成本。",
+        "images": [
+          {
+            "id": "11-digital-human-workflow",
+            "src": "/assets/images/11-digital-human-workflow.webp",
+            "thumb": "/assets/thumbs/11-digital-human-workflow.webp",
+            "alt": "AI画面生成节点工作流与视频预览",
+            "caption": "AI数字人补拍工作流",
+            "scale": 1
+          },
+          {
+            "id": "12-cta-video",
+            "src": "/assets/images/12-cta-video.webp",
+            "thumb": "/assets/thumbs/12-cta-video.webp",
+            "alt": "知识IP视频的结尾关注引导画面",
+            "caption": "结尾引导素材成片",
+            "scale": 1
+          },
+          {
+            "id": "feishu-digital-human-video",
+            "type": "video",
+            "src": "/assets/feishu/media/digital-human.mp4",
+            "poster": "/assets/feishu/media/digital-human-poster.jpg",
+            "caption": "AI生成的数字人成片"
+          }
+        ]
+      },
+      {
+        "id": "ai-guidance",
+        "number": "07",
+        "title": "AI引导素材批量制作",
+        "text": "针对讲书视频结尾关注引导的高频需求，使用TTS2制作克隆音，配合可视化动效制作30—40条不同话术的结尾引导素材，提升结尾口播素材复用率，降低IP重复拍摄成本。",
+        "images": [
+          {
+            "id": "13-voice-clone",
+            "src": "/assets/images/13-voice-clone.webp",
+            "thumb": "/assets/thumbs/13-voice-clone.webp",
+            "alt": "Qwen3-TTS声音克隆节点界面",
+            "caption": "李蕾老师声音克隆流程",
+            "scale": 1
+          },
+          {
+            "id": "14-tts-interface",
+            "src": "/assets/images/14-tts-interface.webp",
+            "thumb": "/assets/thumbs/14-tts-interface.webp",
+            "alt": "TTS2语音生成参数与文本输入界面",
+            "caption": "批量生成不同话术",
+            "scale": 1
+          }
+        ],
+        "audioPlacement": "under-first-image",
+        "audio": [
+          {
+            "id": "feishu-clone-voice-01",
+            "type": "audio",
+            "src": "/assets/feishu/media/clone-voice-01.mp3",
+            "caption": "AI克隆音频样例01"
+          },
+          {
+            "id": "feishu-clone-voice-02",
+            "type": "audio",
+            "src": "/assets/feishu/media/clone-voice-02.mp3",
+            "caption": "AI克隆音频样例02"
+          }
+        ]
+      },
+      {
+        "id": "live-commerce",
+        "number": "08",
+        "title": "直播带货",
+        "text": "参与知识IP带货直播的现场拍摄、场景搭建与直播助理工作，支撑IP在图书教育品类的带货直播运营；项目峰值期（24年下半年）日均带货直播4—5场、场均销售额5000—1万元、半年带货销售额达250万元；偶尔也参与直播内容策划，辅助提升直播场次密度与内容节奏。",
+        "images": []
+      }
+    ],
+    "toolEvidenceBlocks": [
+      {
+        "id": "douyin-sorter",
+        "number": "01",
+        "title": "抖音排序插件",
+        "images": [
+          {
+            "id": "15-douyin-sort-overview",
+            "src": "/assets/images/15-douyin-sort-overview.webp",
+            "thumb": "/assets/thumbs/15-douyin-sort-overview.webp",
+            "alt": "抖音主页与视频排序助手插件界面",
+            "caption": "按互动数据重新排列主页作品",
+            "scale": 1
+          },
+          {
+            "id": "16-douyin-sort-comments",
+            "src": "/assets/images/16-douyin-sort-comments.webp",
+            "thumb": "/assets/thumbs/16-douyin-sort-comments.webp",
+            "alt": "抖音视频评论排序和高赞评论提取界面",
+            "caption": "评论区按点赞量排序",
+            "scale": 1
+          }
+        ]
+      },
+      {
+        "id": "shooting-assistant",
+        "number": "02",
+        "title": "IP助理拍摄助手APP",
+        "images": [
+          {
+            "id": "shooting-schedule-2026-07",
+            "src": "/assets/custom/shooting-schedule-2026-07.jpeg",
+            "thumb": "/assets/custom/shooting-schedule-2026-07.jpeg",
+            "alt": "IP助理拍摄助手最新拍摄排期页面",
+            "caption": "拍摄任务排期",
+            "scale": 1
+          },
+          {
+            "id": "18-shooting-assistant-checklist",
+            "src": "/assets/images/18-shooting-assistant-checklist.webp",
+            "thumb": "/assets/thumbs/18-shooting-assistant-checklist.webp",
+            "alt": "IP助理拍摄助手的出发前设备检查页面",
+            "caption": "拍摄前检查清单",
+            "scale": 1
+          },
+          {
+            "id": "19-shot-notes",
+            "src": "/assets/images/19-shot-notes.webp",
+            "thumb": "/assets/thumbs/19-shot-notes.webp",
+            "alt": "分镜速记页面，记录脚本所需镜头",
+            "caption": "现场分镜快速记录",
+            "scale": 1
+          }
+        ],
+        "text": "在拍摄助手APP中设定拍摄计划后，系统会在拍摄前一天晚上提醒为电池充电，并在拍摄前半小时提醒检查必要设备。APP还内置一键导航和简约的分镜脚本功能，帮助拍摄前准备与现场执行更顺畅。"
+      },
+      {
+        "id": "xiaoliuren",
+        "number": "03",
+        "title": "小六壬APP（玄学小玩具，平时可以用来测测选题能不能爆）",
+        "images": [
+          {
+            "id": "20-xiaoliuren-mode",
+            "src": "/assets/images/20-xiaoliuren-mode.webp",
+            "thumb": "/assets/thumbs/20-xiaoliuren-mode.webp",
+            "alt": "小六壬App的起卦方式选择页面",
+            "caption": "传统文化实验App",
+            "scale": 1
+          },
+          {
+            "id": "21-xiaoliuren-form",
+            "src": "/assets/images/21-xiaoliuren-form.webp",
+            "thumb": "/assets/thumbs/21-xiaoliuren-form.webp",
+            "alt": "小六壬App的数字输入与问题选择页面",
+            "caption": "小六壬测算输入界面",
+            "scale": 1
+          }
+        ]
+      }
+    ],
+    "siteText": {
+      "hero": {
+        "primaryAction": "查看精选项目",
+        "rail": [
+          "CONTENT",
+          "×",
+          "AI WORKFLOW",
+          "×",
+          "CREATIVE OPERATIONS"
+        ]
+      },
+      "about": {
+        "heading": {
+          "index": "01",
+          "eyebrow": "个人经历",
+          "title": "既懂内容判断也能把AI真正接进工作",
+          "description": ""
+        },
+        "englishName": "XIE ZHENYU",
+        "salaryLabel": "期望薪资：",
+        "metaCards": [
+          {
+            "label": "现居",
+            "value": "上海浦东新区"
+          },
+          {
+            "label": "年龄",
+            "value": "26岁"
+          },
+          {
+            "label": "学历",
+            "value": "本科"
+          }
+        ]
+      },
+      "resume": {
+        "heading": {
+          "index": "02",
+          "eyebrow": "FULL RESUME",
+          "title": "教育与技能",
+          "description": ""
+        },
+        "educationLabel": "教育背景",
+        "awardsLabel": "荣誉奖项",
+        "skillsLabel": "技能清单"
+      },
+      "experience": {
+        "heading": {
+          "index": "02",
+          "eyebrow": "WORK EXPERIENCE",
+          "title": "工作经历与核心成果",
+          "description": ""
+        },
+        "secondaryLabel": "实习经历",
+        "resultsLabel": "核心成果"
+      },
+      "tools": {
+        "eyebrow": "用Codex自研的软件与插件",
+        "title": "用Codex做的提效插件和APP"
+      },
+      "contact": {
+        "eyebrow": "LET’S MAKE SOMETHING USEFUL",
+        "titleLines": [
+          "如果你需要一个",
+          "能把AI用进内容结果里的人",
+          "我们聊聊"
+        ],
+        "mailLabel": "发送邮件",
+        "copyLabel": "复制邮箱",
+        "copiedLabel": "邮箱已复制",
+        "copyright": "© 2026 谢振宇",
+        "footerRole": "AI内容运营编导 · 上海",
+        "backToTop": "返回顶部 ↑"
+      }
+    }
+  },
+  "textStyles": {},
+  "layouts": {
+    "siteText.about.heading.title": {
+      "x": -95.75,
+      "y": -10.8828125,
+      "width": 1395.5,
+      "height": 107.88671875
+    },
+    "siteText.about.heading.description": {
+      "x": 44.28125,
+      "y": 3.85546875,
+      "width": 690,
+      "height": 31.4453125
+    }
+  },
+  "exportedAt": "2026-07-06T11:21:45.575Z"
+}
